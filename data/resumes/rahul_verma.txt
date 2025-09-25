@@ -1,0 +1,14 @@
+Rahul Verma
+Email: rahul.verma@example.com | Phone: +91-9811122233 | Location: Bengaluru
+Summary
+AI Developer with 4 years of experience in computer vision and model deployment.
+
+Experience
+- CV Engineer, VisionX (2021-2025): Built detection pipelines.
+- ML Intern, CVLab (2019-2021): Research on detection.
+
+Skills
+Python, OpenCV, TensorFlow, Docker, CV
+
+Education
+B.Tech in Electronics, BIT Mesra

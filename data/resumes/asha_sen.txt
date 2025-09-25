@@ -1,0 +1,14 @@
+Asha Sen
+Email: asha.sen@example.com | Phone: +91-9998887776 | Location: Kolkata
+Summary
+Machine Learning engineer with 7 years of experience in NLP and recommender systems.
+
+Experience
+- ML Engineer, ShopAI (2020-2025): Built recommendation pipelines, productionized models.
+- Data Scientist, Analytica (2018-2020): Deployed NLP models and worked on feature engineering.
+
+Skills
+Python, PyTorch, NLP, Transformers, FastAPI, Docker
+
+Education
+B.Tech in Computer Science, Jadavpur University

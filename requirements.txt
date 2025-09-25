@@ -1,0 +1,11 @@
+python-dotenv
+openai
+faiss-cpu
+pdfplumber
+pymupdf
+pytesseract
+pydantic
+loguru
+streamlit
+langchain
+crewai
